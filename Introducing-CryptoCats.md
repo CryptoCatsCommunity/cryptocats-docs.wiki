@@ -23,10 +23,6 @@ On 17th March the CryptoCats team had a [signing ceremony](https://twitter.com/a
 
 The team allow you to use the artwork for your own personal, non-commercial whilst you own a CryptoCat.  This includes displaying in digital or physical formats. 
 
-## 808-alt-cats
-
-On 19th March, previously deployed contracts were uncovered and quickly claimed.  These contracts are non-canon.  Whilst the 808-alt-cats community own a token ID and a part of history, as not supported by the CryptoCats team, they don't have any rights to the artwork.
-
 ## Conclusion
 
 The story of CryptoCats (along with 808-alt-cats) is far from over.  I am so proud of the team and their success.
