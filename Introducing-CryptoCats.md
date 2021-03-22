@@ -31,6 +31,8 @@ The story of CryptoCats (along with 808-alt-cats) is far from over.  I am so pro
 I am @abcoathup everywhere.  I got to meet the CryptoCats team through FlexDapps Weekly Hack in Melbourne in 2018 and feel privileged to call them friends.
 Whilst I still don't own a cat, I do have a 625Tokens and a signed print.
 
+My advice is only buy art that you love, for a price that you can afford, and if you have rights, [hang it on your wall](https://medium.com/coinmonks/adventures-in-art-1b068ab0ebed) and enjoy. The price of any collectible can go to zero if no one else wants to collect it any more, but your love for it doesn't need to change.
+
 ## References
 ### Editions
 * https://twitter.com/CryptoCats26/status/930587736834064384 (MVP - 12 cats)
