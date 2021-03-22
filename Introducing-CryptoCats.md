@@ -16,7 +16,8 @@ The Blockathon edition have the Australian green and gold in the bottom right co
 There was even more demand for cats but there still wasn't a business model.  The team went back to the drawing board and did one more release, charging for each cat.  The final release was in December 2017, 436 cats.
 https://twitter.com/CryptoCats26/status/943178073096077312
 
-CryptoCats was now part of NFT history.  I met the team in 2018 and thought 0.8 Ether was above my art budget (same goes for $50 for a CryptoPunk).
+CryptoCats was now part of NFT history.  
+I met the team in 2018 and thought 0.8 Ether was above my art budget (same goes for $50 for a CryptoPunk).
 The price of Ether increased and in 2021 they were still outside my budget.
 
 
@@ -33,8 +34,6 @@ https://etherscan.io/address/0x088C6Ad962812b5Aa905BA6F3c5c145f9D4C079f#analytic
 
 The remaining cats were quickly sold out.
 https://twitter.com/BokkyPooBah/status/1370225824641609735
-
-Except for poor 
 
 An active community developed on Discord, including fan art.
 
@@ -61,13 +60,6 @@ The team allow you to use the artwork for your own personal, non-commercial whil
 The story of CryptoCats is far from over, and there is a lot more history to share.  
 I am so proud of the team and their success and can't wait to see what happens next.
 
-## About me
-I am @abcoathup everywhere.  I first met the CryptoCats team through FlexDapps Weekly Hack in Melbourne in 2018 and feel privileged to call them friends.
-Whilst I still don't own a cat, I do have a 625Tokens and a signed print.
-
-My advice is only buy art that you love, for a price that you can afford, and if you have rights, [hang it on your wall](https://medium.com/coinmonks/adventures-in-art-1b068ab0ebed) and enjoy. 
-The price of any collectible can go to zero if no one else wants to collect it any more, but your love for it doesn't need to change.
-
 ## References
 ### Editions
 * https://twitter.com/CryptoCats26/status/930587736834064384 (MVP - 12 cats)
@@ -75,7 +67,7 @@ The price of any collectible can go to zero if no one else wants to collect it a
 * https://twitter.com/CryptoCats26/status/943178073096077312 (December 2017 edition - 436 cats)
 
 ### Official contracts
-* https://twitter.com/CryptoCats26/status/1372830742372249607
+* https://twitter.com/CryptoCats26/status/1372830743701778439
 
 ### Extra
 * https://cryptocats.thetwentysix.io/about-cryptocats.html
